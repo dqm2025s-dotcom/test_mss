@@ -1,0 +1,134 @@
+html {
+  font-size: 62.5%;
+  box-sizing: border-box;
+}
+
+*, *::before, *::after {
+  margin: 0;
+  padding: 0;
+  box-sizing: inherit;
+}
+
+body {
+  font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  background-color: #f4f4f4;
+}
+
+/* Main Menu Styles */
+.main-menu {
+  text-align: center;
+  background: white;
+  padding: 4rem;
+  border-radius: 10px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+.main-menu h1 {
+  font-size: 3rem;
+  margin-bottom: 3rem;
+  color: #333;
+}
+
+.menu-btn {
+  display: inline-block;
+  padding: 1.5rem 3rem;
+  font-size: 2rem;
+  color: white;
+  background-color: #007bff;
+  text-decoration: none;
+  border-radius: 5px;
+  transition: background-color 0.3s;
+}
+
+.menu-btn:hover {
+  background-color: #0056b3;
+}
+
+/* Calculator Styles */
+.calculator {
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  width: 400px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+  background-color: #fff;
+}
+
+.calculator-screen {
+  width: 100%;
+  font-size: 5rem;
+  height: 80px;
+  border: none;
+  background-color: #252525;
+  color: #fff;
+  text-align: right;
+  padding-right: 20px;
+  padding-left: 10px;
+  border-top-left-radius: 5px;
+  border-top-right-radius: 5px;
+}
+
+.calculator-keys {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  grid-auto-rows: 60px;
+  grid-gap: 20px;
+  padding: 20px;
+}
+
+button {
+  height: 100%;
+  width: 100%;
+  border-radius: 3px;
+  border: 1px solid #c4c4c4;
+  background-color: transparent;
+  font-size: 2rem;
+  color: #333;
+  cursor: pointer;
+  transition: all 0.2s ease-in-out;
+}
+
+button:hover {
+  background-color: #eaeaea;
+}
+
+.operator {
+  color: #fff;
+  background-color: #ff9f0a;
+  border-color: #e38d09;
+}
+
+.operator:hover {
+  background-color: #d68608;
+}
+
+.all-clear {
+  background-color: #ff3b30;
+  border-color: #d13028;
+  color: #fff;
+}
+
+.all-clear:hover {
+  background-color: #c92f26;
+}
+
+.equal-sign {
+  background-color: #34c759;
+  border-color: #2da84b;
+  color: #fff;
+}
+
+.equal-sign:hover {
+  background-color: #289643;
+}
+
+.span-2-cols {
+  grid-column: span 2;
+}
+
+.span-2-rows {
+  grid-row: span 2;
+}
